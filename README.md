@@ -29,3 +29,7 @@ La asignatura introduce los fundamentos de la simulación: la construcción de m
 | APE 5 | Generador Congruencial Lineal (LCG)  | https://github.com/Zoe777zz/Practica_05_Simulacion_5A.git |
 | APE 6 | Números pseudoaleatorios mediante Chi-cuadrado y Kolmogorov-Smirnov | https://github.com/Zoe777zz/Practica_06_Simulacion_5A.git |
 | APE 7 | Estimación de resultados mediante el método de Monte Carlo | https://github.com/Zoe777zz/Practica_07_Simulacion_5A.git|
+| APE 8 | Generacion de variables aleatorias por Transformada Inversa | https://github.com/Zoe777zz/Practica_08_Simulacion_5A.git|
+
+
+
