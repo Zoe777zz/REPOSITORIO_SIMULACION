@@ -1,4 +1,4 @@
-# E-portafolio de Simulación
+# Portafolio de Simulación
 
 **Universidad Nacional de Loja · FEIRNNR · Carrera de Computación**
 
