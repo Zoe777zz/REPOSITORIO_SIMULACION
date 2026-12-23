@@ -1,0 +1,10 @@
+# Dependencias de todos los APE en un único entorno virtual.
+-r Practica_01/requirements.txt
+-r Practica_02/requirements.txt
+-r Practica_03/requirements.txt
+-r Practica_05/requirements.txt
+-r Practica_06/requirements.txt
+-r Practica_07/requirements.txt
+-r Practica_08/requirements.txt
+-r Practica_09/requirements.txt
+-r Practica_10/requirements.txt
