@@ -130,14 +130,5 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-Si hay cambios locales, revísalos con `git status` antes de actualizar. No vuelvas a clonar para cada práctica. Para salir del entorno virtual usa `deactivate`.
 
-## Guía para la comprobación académica
 
-1. Seleccionar cualquier APE en el índice.
-2. Leer los parámetros y seguir los comandos de su README.
-3. Ejecutar el código y revisar los resultados esperados.
-4. Interpretar las tablas y gráficas en relación con el modelo y los parámetros.
-5. Consultar el informe PDF como evidencia del trabajo.
-
-Las semillas definidas permiten reproducir experimentos deterministas. En los ensayos con semilla automática y mediciones de tiempo, los valores pueden cambiar entre ejecuciones. Esto es parte de su naturaleza experimental.
