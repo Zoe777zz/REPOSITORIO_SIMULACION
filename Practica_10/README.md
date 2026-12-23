@@ -63,12 +63,3 @@ python main.py
 
 En la ventana, ingresa N y semilla, pulsa Generar y selecciona una distribución en la tabla para visualizarla. Se guarda `resultados/comparacion.csv` con medias, varianzas, desviaciones e índices de aceptación, y nueve PNG en `resultados/graficas/`. También puedes ejecutar sin abrir una ventana con `python main.py --sin-gui`, que usa los parámetros predeterminados. La media y varianza muestrales deben aproximarse a las teóricas, sin necesidad de coincidir exactamente.
 
-## 7. Verificación automatizada
-
-Para comprobar esta práctica sin abrir ventanas, vuelve a la raíz del repositorio (desde esta carpeta, `cd ..`) y ejecuta:
-
-```bash
-bash scripts/comprobar.sh 10
-```
-
-El script ejecuta los pasos aplicables y termina con `APE 10: OK` solo si todos finalizan correctamente. La comprobación automática no sustituye la demostración visual cuando se solicite.

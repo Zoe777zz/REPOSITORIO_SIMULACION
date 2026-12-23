@@ -56,12 +56,3 @@ python python/main.py graficar
 
 Se generan los CSV `resultados_python.csv`, `resultados_java.csv`, las dos secuencias y `comparacion.csv` dentro de resultados. Los conteos, estimaciones y secuencias iniciales coinciden; la duración puede variar. Las gráficas son `convergencia_pi.png`, `error_absoluto.png` y `comparacion_tiempos.png`.
 
-## 7. Verificación automatizada
-
-Para comprobar esta práctica sin abrir ventanas, vuelve a la raíz del repositorio (desde esta carpeta, `cd ..`) y ejecuta:
-
-```bash
-bash scripts/comprobar.sh 07
-```
-
-El script ejecuta los pasos aplicables y termina con `APE 07: OK` solo si todos finalizan correctamente. Las salidas se regeneran y pueden reemplazar los archivos de ejemplo.

@@ -58,12 +58,3 @@ python app.py
 
 Abre [http://127.0.0.1:5000](http://127.0.0.1:5000), introduce N (por ejemplo 1) y ejecuta. La tabla incluye ρ, L, Lq, W, Wq y promedios simulados; hay gráficas de cola, espera y utilización y una animación conceptual FIFO. Los datos se mantienen en memoria. Al aumentar λ hacia μ, crece la espera teórica; las mediciones simuladas varían por semilla. Detén Flask con Ctrl+C. Si el puerto 5000 está ocupado, ciérralo antes.
 
-## 7. Verificación automatizada
-
-Para comprobar esta práctica sin abrir ventanas, vuelve a la raíz del repositorio (desde esta carpeta, `cd ..`) y ejecuta:
-
-```bash
-bash scripts/comprobar.sh 03
-```
-
-El script ejecuta los pasos aplicables y termina con `APE 03: OK` solo si todos finalizan correctamente. La comprobación automática no sustituye la demostración visual cuando se solicite.

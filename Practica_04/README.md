@@ -61,12 +61,3 @@ Java guarda `resultados_java.csv` con encabezado y 101 filas. La primera es `0,9
 
 **Visualización:** abre `modelo_sir_netlogo.nlogox` con NetLogo 7. Presiona CARGAR JAVA y selecciona el CSV generado; pulsa SIMULAR (Forever) para reproducir los datos y LIMPIAR para reiniciar. Las cuatro gráficas representan S, I, R y su evolución conjunta. NetLogo reproduce los resultados, no vuelve a calcular los contagios.
 
-## 7. Verificación automatizada
-
-Para comprobar esta práctica sin abrir ventanas, vuelve a la raíz del repositorio (desde esta carpeta, `cd ..`) y ejecuta:
-
-```bash
-bash scripts/comprobar.sh 04
-```
-
-El script ejecuta los pasos aplicables y termina con `APE 04: OK` solo si todos finalizan correctamente. La visualización de NetLogo se verifica aparte en su aplicación de escritorio.

@@ -57,12 +57,3 @@ python main.py
 
 La consola muestra P0, r, sigma, dt y tiempo. Se abre una gráfica de población frente al tiempo con cuatro curvas y se guarda `resultados/comparacion_modelos.png`. Las trayectorias parten de P0=1000 y divergen según las ecuaciones. Cierra la ventana para terminar.
 
-## 7. Verificación automatizada
-
-Para comprobar esta práctica sin abrir ventanas, vuelve a la raíz del repositorio (desde esta carpeta, `cd ..`) y ejecuta:
-
-```bash
-bash scripts/comprobar.sh 02
-```
-
-El script ejecuta los pasos aplicables y termina con `APE 02: OK` solo si todos finalizan correctamente. La comprobación automática no sustituye la demostración visual cuando se solicite.

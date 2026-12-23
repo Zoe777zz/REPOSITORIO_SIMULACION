@@ -62,12 +62,3 @@ Revisa los estadísticos y valores p para ambas configuraciones. Las carpetas `r
 
 Para variar parámetros: `python python/practica06.py --n 10000 --semilla 2026 --config buena`. Usa al menos 50 valores para obtener frecuencias esperadas de 5 o más.
 
-## 7. Verificación automatizada
-
-Para comprobar esta práctica sin abrir ventanas, vuelve a la raíz del repositorio (desde esta carpeta, `cd ..`) y ejecuta:
-
-```bash
-bash scripts/comprobar.sh 06
-```
-
-El script ejecuta los pasos aplicables y termina con `APE 06: OK` solo si todos finalizan correctamente. Las salidas se regeneran y pueden reemplazar los archivos de ejemplo.

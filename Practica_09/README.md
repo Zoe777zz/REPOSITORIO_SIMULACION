@@ -61,12 +61,3 @@ python python/controlador/comparar.py
 
 Se crean `muestras.csv` y `resumen.csv` para Python y Java, cuatro gráficas y `resultados/comparacion.txt`. Revisa las eficiencias experimentales y sus valores teóricos. El comparador verifica todas las filas con tolerancia numérica 1e-10. La propuesta triangular mejora la eficiencia respecto de la uniforme.
 
-## 7. Verificación automatizada
-
-Para comprobar esta práctica sin abrir ventanas, vuelve a la raíz del repositorio (desde esta carpeta, `cd ..`) y ejecuta:
-
-```bash
-bash scripts/comprobar.sh 09
-```
-
-El script ejecuta los pasos aplicables y termina con `APE 09: OK` solo si todos finalizan correctamente. Las salidas se regeneran y pueden reemplazar los archivos de ejemplo.

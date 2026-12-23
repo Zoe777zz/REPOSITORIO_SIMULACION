@@ -60,12 +60,3 @@ python comparar.py
 
 La consola indica que coinciden los 10000 valores en los dos lenguajes, y que la otra semilla también coincide entre lenguajes pero cambia la secuencia. Consulta `salidas/comparacion_20.csv`, los cuatro archivos de secuencias, `grafica_secuencias.png` e `histograma.png`. La comparación comprueba toda la muestra, no solo las primeras 20 filas.
 
-## 7. Verificación automatizada
-
-Para comprobar esta práctica sin abrir ventanas, vuelve a la raíz del repositorio (desde esta carpeta, `cd ..`) y ejecuta:
-
-```bash
-bash scripts/comprobar.sh 05
-```
-
-El script ejecuta los pasos aplicables y termina con `APE 05: OK` solo si todos finalizan correctamente. Las salidas se regeneran y pueden reemplazar los archivos de ejemplo.
