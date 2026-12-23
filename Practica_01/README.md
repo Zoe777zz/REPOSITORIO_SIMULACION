@@ -62,12 +62,4 @@ python main.py
 
 Se imprimen las dos tablas con hora, H, N, Tf e índice. Se abre una gráfica con las dos curvas y los tres umbrales. Cierra la ventana para terminar. También se guarda `resultados/indice_lluvia.png`. Comprueba que el índice de cada fila se calcule según los pesos y que los estados correspondan a los umbrales.
 
-## 7. Verificación automatizada
 
-Para comprobar esta práctica sin abrir ventanas, vuelve a la raíz del repositorio (desde esta carpeta, `cd ..`) y ejecuta:
-
-```bash
-bash scripts/comprobar.sh 01
-```
-
-El script ejecuta los pasos aplicables y termina con `APE 01: OK` solo si todos finalizan correctamente. La comprobación automática no sustituye la demostración visual cuando se solicite.
