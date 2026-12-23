@@ -102,21 +102,8 @@ python main.py
 
 Para elegir otro APE, cierra el programa, vuelve a la raíz con `cd ..` y consulta su README en el índice. Para la APE 03 ejecuta `python app.py` en su carpeta y abre http://127.0.0.1:5000. Para Java, aplica los comandos de compilación y ejecución del README correspondiente.
 
-### 4. Comprobar la ejecución
 
-Desde la **raíz** del repositorio:
-
-```bash
-# Ejecutar únicamente APE 08
-bash scripts/comprobar.sh 08
-
-# Ejecutar los diez APE de forma automatizada
-bash scripts/comprobar.sh todos
-```
-
-La comprobación usa Matplotlib sin ventanas y vuelve a generar los resultados. Para APE 03 prueba el acceso HTTP mediante el cliente de prueba de Flask; para APE 04 verifica el CSV de Java, pero NetLogo debe abrirse aparte; para APE 10 ejecuta el modo de consola. Cada práctica solo imprime OK después de completar sus pasos. Consulta el [registro de comprobación técnica](docs/COMPROBACION.md) para conocer el alcance de las pruebas realizadas.
-
-### 5. Actualizar y volver a ejecutar posteriormente
+### 4. Actualizar y volver a ejecutar posteriormente
 
 Desde la raíz, para obtener cambios publicados:
 
