@@ -1,4 +1,4 @@
-# E-portafolio de Simulación
+# Portafolio de Simulación
 
 **Universidad Nacional de Loja** · FEIRNNR · Carrera de Computación
 
@@ -8,12 +8,11 @@
 | Asignatura | Simulación |
 | Ciclo | Quinto |
 | Docente | José O. Guamán Q. |
-| Entorno | Ubuntu (Linux) |
-| Repositorio | [GitHub — REPOSITORIO_SIMULACION](https://github.com/Zoe777zz/REPOSITORIO_SIMULACION) |
+
 
 ## Presentación
 
-Este e-portafolio reúne las diez Actividades Práctico-Experimentales (APE) desarrolladas en la asignatura de Simulación y constituye el APE adicional de portafolio. Cada actividad contiene su informe técnico, código fuente y documentación de ejecución. Los proyectos se pueden consultar y ejecutar de forma independiente dentro de este **único repositorio**.
+Este portafolio reúne las diez Actividades Práctico-Experimentales (APE) desarrolladas en la asignatura de Simulación. Cada actividad contiene su informe técnico, código fuente y documentación de ejecución. Los proyectos se pueden consultar y ejecutar de forma independiente dentro de este **único repositorio**.
 
 El contenido abarca modelos matemáticos, simulación de eventos discretos, modelos epidemiológicos, generación de números pseudoaleatorios, validación estadística, Monte Carlo y generación de variables aleatorias.
 
