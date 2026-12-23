@@ -39,6 +39,8 @@ REPOSITORIO_SIMULACION/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
+├── docs/
+│   └── COMPROBACION.md
 ├── scripts/
 │   └── comprobar.sh
 ├── Practica_01/
@@ -117,7 +119,7 @@ bash scripts/comprobar.sh 08
 bash scripts/comprobar.sh todos
 ```
 
-La comprobación usa Matplotlib sin ventanas y vuelve a generar los resultados. Para APE 03 prueba el acceso HTTP mediante el cliente de prueba de Flask; para APE 04 verifica el CSV de Java, pero NetLogo debe abrirse aparte; para APE 10 ejecuta el modo de consola. Cada práctica solo imprime OK después de completar sus pasos.
+La comprobación usa Matplotlib sin ventanas y vuelve a generar los resultados. Para APE 03 prueba el acceso HTTP mediante el cliente de prueba de Flask; para APE 04 verifica el CSV de Java, pero NetLogo debe abrirse aparte; para APE 10 ejecuta el modo de consola. Cada práctica solo imprime OK después de completar sus pasos. Consulta el [registro de comprobación técnica](docs/COMPROBACION.md) para conocer el alcance de las pruebas realizadas.
 
 ### 5. Actualizar y volver a ejecutar posteriormente
 
