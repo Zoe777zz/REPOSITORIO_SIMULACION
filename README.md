@@ -38,10 +38,6 @@ REPOSITORIO_SIMULACION/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── docs/
-│   └── COMPROBACION.md
-├── scripts/
-│   └── comprobar.sh
 ├── Practica_01/
 ├── Practica_02/
 ├── Practica_03/
